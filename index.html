@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second exercise</title>
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script defer>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const navbarToggler = document.getElementById("navbar-toggler");
+
+            hamburger.addEventListener("click", () => {
+                hamburger.classList.toggle("active");
+
+                const isOpen = navbarToggler.classList.contains("list-collapsed");
+                if (isOpen) {
+                    // Expand
+                    navbarToggler.classList.remove("list-collapsed");
+                    navbarToggler.style.maxHeight = navbarToggler.scrollHeight + "px";
+                } else {
+                    // Collapse
+                    navbarToggler.classList.add("list-collapsed");
+                    navbarToggler.style.maxHeight = 0;
+                }
+            });
+            window.addEventListener("resize", () => {
+                if (navbarToggler.classList.contains("navbar-toggler")) {
+                    // Reset max-height to new scrollHeight
+                    navbarToggler.style.maxHeight = navbarToggler.scrollHeight + "px";
+                }
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar-wrapper">
+            <div class="navbar">
+                <a class="navbar-brand" href="#">Carousel</a>
+                <div id="hamburger" class="hamburger">
+                    <img class="hamburger-img" src="./assets/main-hamburger.png" alt="toggle_img">
+                </div>
+                <div id="navbar-toggler" class="navbar-toggler list-collapsed">
+                    <ul class="navbar-list">
+                        <li class="nav-list-item"><a>Home</a></li>
+                        <li class="nav-list-item"><a>Link</a></li>
+                        <li class="nav-list-item"><a>Disabled</a></li>
+                    </ul>
+                    <form action="" class="navbar-input-form">
+                        <input type="text" placeholder="Search" class="form-input-control">
+                        <button type="submit" class="search-button">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1 class="carousel-heading">Carousel Styles</h1>
+                <p class="carousel-content">This is a space for the carousel type styling which is yet to be implemeted
+                    in
+                    this website.</p>
+            </div>
+        </section>
+
+        <section class="heading-section">
+            <div class="container">
+                <div class="heading-content-wrapper">
+                    <div class="heading-item">
+                        <div class="heading-img-wrapper"><img class="heading-img" src="https://picsum.photos/200"
+                                alt="circle-img"></div>
+                        <h2 class="feature-heading">Heading</h2>
+                        <div class="desc-bottom">
+                            <p class="heading-desc">Some representative placeholder content for the three columns of
+                                text
+                                below
+                                the carousel. This is the first column.</p>
+                            <a class="feature-details-btn">View details >></a>
+                        </div>
+                    </div>
+                    <div class="heading-item">
+                        <div class="heading-img-wrapper"><img class="heading-img" src="https://picsum.photos/200"
+                                alt="circle-img"></div>
+                        <h2 class="feature-heading">Heading</h2>
+                        <div class="desc-bottom">
+                            <p class="heading-desc">Some representative placeholder content for the three columns of
+                                text
+                                below
+                                the carousel. This is the first column.</p>
+                            <a class="feature-details-btn">View details >></a>
+                        </div>
+                    </div>
+                    <div class="heading-item">
+                        <div class="heading-img-wrapper"><img class="heading-img" src="https://picsum.photos/200"
+                                alt="circle-img"></div>
+                        <h2 class="feature-heading">Heading</h2>
+                        <div class="desc-bottom">
+                            <p class="heading-desc">Some representative placeholder content for the three columns of
+                                text
+                                below
+                                the carousel. This is the first column.</p>
+                            <a class="feature-details-btn">View details >></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="container">
+                <div class="features">
+                    <div class="features-child-content">
+                        <div class="feature-heading">
+                            <h2 class="heading-info">First featurette heading. <span class="feature-heading-span">It’ll
+                                    blow
+                                    your mind.</span></h2>
+                            <p class="lead">Some great placeholder content for the first featurette here. Imagine some
+                                exciting prose here.</p>
+                        </div>
+                    </div>
+                    <div class="feature-img-wrapper">
+                        <div class="feature-img-wrapper"><img class="feature-img" src="https://picsum.photos/500" alt=""
+                                class="feature-placeholder-img">
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="features">
+
+                    <div class="features-child-content">
+                        <div class="feature-heading">
+                            <h2 class="heading-info">Second featurette heading. <span class="feature-heading-span">It’ll
+                                    blow
+                                    your mind.</span></h2>
+                            <p class="lead">Some great placeholder content for the first featurette here. Imagine some
+                                exciting prose here.</p>
+                        </div>
+                    </div>
+                    <div class="feature-img-wrapper"><img class="feature-img" src="https://picsum.photos/500" alt=""
+                            class="feature-placeholder-img">
+                    </div>
+                </div>
+
+
+
+                <div class="features">
+                    <div class="features-child-content">
+                        <div class="feature-heading">
+                            <h2 class="heading-info">Third featurette heading. <span class="feature-heading-span">It’ll
+                                    blow
+                                    your mind.</span></h2>
+                            <p class="lead">Some great placeholder content for the first featurette here. Imagine some
+                                exciting prose here.</p>
+                        </div>
+                    </div>
+                    <div class="feature-img-wrapper"><img class="feature-img" src="https://picsum.photos/500" alt=""
+                            class="feature-placeholder-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-link"><a href="#">Back to top</a></div>
+                <div class="footer-content">
+                    <p>© 2017–2021 Company, Inc.</p>
+                    <ul class="footer-list">
+                        <li class="footer-list-item"><a href="#">Privacy</a></li>
+                        <li class="footer-list-item"><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
